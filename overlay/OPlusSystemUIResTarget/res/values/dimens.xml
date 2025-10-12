@@ -4,8 +4,14 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- the padding on the start of the statusbar -->
-    <dimen name="status_bar_padding_start">8dp</dimen>
+    <!-- Match the 16dp QS edges even when Clock reloads its own padding. -->
+    <dimen name="status_bar_padding_start">16dp</dimen>
+    <dimen name="status_bar_clock_starting_padding">0dp</dimen>
+
+    <!-- The end inset already reserves space for the privacy dot. Leave a 2dp gap. -->
+    <dimen name="ongoing_appops_dot_min_padding">14dp</dimen>
+    <dimen name="status_bar_padding_end">2dp</dimen>
+    <dimen name="status_bar_icons_padding_end">0dp</dimen>
 
     <!-- Location on the screen of the center of the physical power button. This is a reasonable
     default that should be overridden by device-specific overlays. -->
