@@ -7,6 +7,9 @@
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := xxxhdpi
 
+# Camera
+TARGET_EXCLUDES_APERTURE := true
+
 # Alert slider
 PRODUCT_PACKAGES += \
     KeyHandler \
@@ -118,3 +121,6 @@ $(call inherit-product, device/oneplus/sm8750-common/common.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/dodge/dodge-vendor.mk)
+
+# OPlus Camera
+$(call inherit-product-if-exists, vendor/oplus/camera/dodge/opluscamera.mk)
