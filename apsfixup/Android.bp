@@ -1,0 +1,17 @@
+/*
+ * Copyright (C) 2026 The PenguinOS Project
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+// Loaded into com.oplus.camera as a DT_NEEDED of libAlgoProcess.so
+cc_library_shared {
+    name: "libapsfixup",
+    srcs: ["apsfixup.cpp"],
+    shared_libs: ["liblog"],
+    device_specific: true,
+    compile_multilib: "64",
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}

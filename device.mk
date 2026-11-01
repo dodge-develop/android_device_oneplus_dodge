@@ -9,6 +9,8 @@ PRODUCT_AAPT_PREF_CONFIG := xxxhdpi
 
 # Camera
 TARGET_EXCLUDES_APERTURE := true
+PRODUCT_PACKAGES += \
+    libapsfixup
 
 # Alert slider
 PRODUCT_PACKAGES += \
