@@ -179,9 +179,7 @@ odm/etc/camera/config/dodgemain
 odm/etc/camera/config/dodgetele
 odm/etc/camera/config/dodgetele2
 odm/etc/camera/config/dodgeultrawide
-odm/etc/camera/config/oplus_camera_algo_switch_config
 odm/etc/camera/config/oplus_camera_algo_traversal_config.json
-odm/etc/camera/config/oplus_camera_aps_config
 odm/etc/camera/config/oplus_camera_config
 odm/etc/camera/config/oplus_camera_preview_decision_config.json
 odm/etc/camera/config/oplus_preview_decision_params.json
@@ -809,7 +807,6 @@ odm/etc/camera/camera_engmode.xml
 odm/etc/camera/capture_bokeh_params.json
 odm/etc/camera/capture_lutportrait_params.json
 odm/etc/camera/capture_neonportrait_params.json
-odm/etc/camera/conf_tuning_params.json
 odm/etc/camera/distortionParams.bin
 odm/etc/camera/eeprom_dodgefront_eeprom.bin
 odm/etc/camera/eeprom_dodgemain_eeprom.bin
@@ -962,7 +959,6 @@ odm/lib64/libapsdngsdk.so
 odm/lib64/libapsexif.so
 odm/lib64/libapsjpeg.so
 odm/lib64/libapspng.so
-odm/lib64/libapsultrahdr.so
 odm/lib64/libapsyuv.so
 odm/lib64/libarc.ion.so
 odm/lib64/libarcsoft_ai_moon.so
@@ -1859,4 +1855,14 @@ odm/etc/wifi/peach/regdb.bin
 odm/etc/wifi/peach/regdb_version
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
 
+# Camera tone
+odm/etc/camera/conf_tuning_params.json
+
 # vi:ft=conf
+
+# Camera pipeline
+odm/etc/camera/config/oplus_camera_aps_config|36d0a0b23e6b2e06f22fa03a05137b143a0a3c5a|71f8f7ba4411e78506ba3c195d44efab269e4891
+odm/etc/camera/config/oplus_camera_algo_switch_config|5090c426967ca3add4fe924040ae999691fdb219|c01ff8161ac818c986ee8440a389bc2555c3e472
+
+# Camera UltraHDR - from OnePlus 15 CPH2747_17.0.0.102(EX01)
+op15/odm/lib64/libapsultrahdr.so:odm/lib64/libapsultrahdr.so|9fc8eeaae792d64384a11e45fa78383adab8f0fa|9fc8eeaae792d64384a11e45fa78383adab8f0fa

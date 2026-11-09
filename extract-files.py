@@ -4,6 +4,17 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+import sys
+from pathlib import Path
+
+sys.path.append(str(Path(__file__).resolve().parents[3] / 'vendor/oplus/camera/dodge'))
+from op15_tuning import apply_op15_tone
+from op15_pipeline import (
+    apply_op15_pipeline,
+    verify_op15_blob,
+    verify_pipeline_outputs,
+)
+
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -28,6 +39,13 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    'odm/lib64/libapsultrahdr.so': blob_fixup().call(verify_op15_blob),
+    (
+        'odm/etc/camera/config/oplus_camera_aps_config',
+        'odm/etc/camera/config/oplus_camera_algo_switch_config',
+    ): blob_fixup().call(apply_op15_pipeline),
+    'odm/etc/camera/conf_tuning_params.json': blob_fixup()
+        .call(apply_op15_tone),
     (
         'odm/bin/hw/vendor-oplus-hardware-touch-V2-service',
         'vendor/lib64/libcamxcoreutils.so',
@@ -109,3 +127,6 @@ if __name__ == '__main__':
         module, 'sm8750-common', module.vendor
     )
     utils.run()
+    verify_pipeline_outputs(
+        Path(__file__).resolve().parents[3] / 'vendor/oneplus/dodge/proprietary'
+    )
