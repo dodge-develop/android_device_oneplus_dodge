@@ -98,6 +98,14 @@ PRODUCT_COPY_FILES += \
 # Sensors
 $(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_FUSIONLIGHT,true)
 
+# ProXDR
+PRODUCT_PRODUCT_PROPERTIES += \
+    persist.sys.feature.hdr_vision_app=1 \
+    persist.sys.feature.localhdr_version=2 \
+    persist.sys.feature.screen_multi_bits=10 \
+    persist.sys.feature.support.edrlistener=true \
+    persist.sys.feature.uhdr.support=true
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
