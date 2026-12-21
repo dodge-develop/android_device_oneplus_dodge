@@ -45,7 +45,7 @@ $(call inherit-product, hardware/dolby/dolby.mk)
 # Keymint
 PRODUCT_PACKAGES += \
     android.hardware.security.keymint3-service.strongbox.nxp \
-    android.hardware.weaver-service.nxp
+    android.hardware.weaver2-service.nxp
 
 PRODUCT_SOONG_NAMESPACES += \
     hardware/nxp/keymint/generic \
