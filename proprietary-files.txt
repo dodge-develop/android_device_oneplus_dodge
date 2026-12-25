@@ -1,7 +1,7 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
 ## are from OnePlus 13 (CPH2653_16.0.10.600(EX01)).
 ## Camera sections including camera firmware: CPH2649_17.0.1.202(EX01),
-## except for the separately pinned OnePlus 15 UltraHDR library.
+## except for the separately pinned Live Photo EIS and OnePlus 15 UltraHDR libraries.
 
 # ACDB
 odm/etc/acdbdata/acdb_cal.acdb:vendor/etc/acdbdata/sun_mtp/acdb_cal.acdb
@@ -1865,6 +1865,9 @@ odm/etc/camera/conf_tuning_params.json
 # Camera pipeline
 odm/etc/camera/config/oplus_camera_aps_config|36d0a0b23e6b2e06f22fa03a05137b143a0a3c5a|71f8f7ba4411e78506ba3c195d44efab269e4891
 odm/etc/camera/config/oplus_camera_algo_switch_config|5090c426967ca3add4fe924040ae999691fdb219|c01ff8161ac818c986ee8440a389bc2555c3e472
+
+# Camera Live Photo EIS - from vendor/oneplus/dodge 27bdecb, already fixed up
+odm/lib64/libEISLive.so|33785e490e6f8f20e83b56ad84acf4b0f213f830
 
 # Camera UltraHDR - from OnePlus 15 CPH2747_17.0.0.102(EX01)
 op15/odm/lib64/libapsultrahdr.so:odm/lib64/libapsultrahdr.so|9fc8eeaae792d64384a11e45fa78383adab8f0fa|9fc8eeaae792d64384a11e45fa78383adab8f0fa
