@@ -1,0 +1,2 @@
+# SM8750 registers the offline service without granting lookup to HAL clients.
+allow opluscamera_app vendor_hal_offlinecamera_service:service_manager find;
