@@ -1,2 +1,7 @@
 # Loaded with libAlgoProcess.so (DT_NEEDED), also by apps through the sphal namespace
 /(vendor|odm)/lib(64)?/libapsfixup\.so    u:object_r:same_process_hal_file:s0
+
+# AON's libaiboost loads its delegate and QNN backend from aiframe in sphal.
+/odm/lib64/aiframe/libaiboost_qnn_external_delegate\.so    u:object_r:same_process_hal_file:s0
+/odm/lib64/aiframe/libQnn(Htp|HtpPrepare|HtpV79Stub|System)\.so    u:object_r:same_process_hal_file:s0
+/odm/lib64/aiframe/cdsp/(signed|unsigned)/libQnnHtpV79Skel\.so    u:object_r:same_process_hal_file:s0
